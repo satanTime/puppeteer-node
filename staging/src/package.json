@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "puppeteer": "25.19.0"
   }
 }
